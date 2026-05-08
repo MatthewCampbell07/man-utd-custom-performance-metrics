@@ -1,0 +1,109 @@
+"","Player","Match_Date","Team","Opponent","Home_Away","Min","Pos","PrgP_Passes","PrgC_Carries.x","PrgP","KP","Final_Third","PrgR_Receiving","MatchImpactScore","DefensiveScore"
+"1","Matheus Cunha","2025-08-17","Manchester United","Arsenal","Home",90,"FW,AM",3,5,3,1,0,5,0.325454545454545,0.00416666666666665
+"2","Mason Mount","2025-08-17","Manchester United","Arsenal","Home",64,"AM",5,2,5,2,5,3,0.30976430976431,0.00296296296296295
+"3","Benjamin Šeško","2025-08-17","Manchester United","Arsenal","Home",26,"FW",1,0,1,2,0,2,0.0442525252525253,-0.0288888888888889
+"4","Bryan Mbeumo","2025-08-17","Manchester United","Arsenal","Home",90,"AM",3,8,3,1,1,11,0.471666666666667,-0.05
+"5","Bruno Fernandes","2025-08-17","Manchester United","Arsenal","Home",90,"CM",10,2,10,5,5,3,0.760606060606061,0.0791666666666666
+"6","Casemiro","2025-08-17","Manchester United","Arsenal","Home",64,"CM",4,0,4,1,2,1,0.165279461279461,0.151111111111111
+"7","Manuel Ugarte","2025-08-17","Manchester United","Arsenal","Home",26,"CM",6,2,6,1,6,1,0.121070707070707,-0.0288888888888889
+"8","Patrick Dorgu","2025-08-17","Manchester United","Arsenal","Home",90,"WB",2,3,2,0,2,7,0.241969696969697,0.383333333333333
+"9","Diogo Dalot","2025-08-17","Manchester United","Arsenal","Home",54,"WB",1,0,1,1,1,4,0.0828181818181818,0.0325
+"10","Amad Diallo","2025-08-17","Manchester United","Arsenal","Home",36,"WB",2,5,2,1,0,4,0.112545454545455,0.0316666666666667
+"11","Luke Shaw","2025-08-17","Manchester United","Arsenal","Home",79,"CB",5,2,5,1,5,1,0.322516835016835,0.11337962962963
+"12","Harry Maguire","2025-08-17","Manchester United","Arsenal","Home",11,"CB",0,0,0,0,0,2,0.00222222222222222,-0.00611111111111111
+"13","Matthijs de Ligt","2025-08-17","Manchester United","Arsenal","Home",90,"CB",4,1,4,1,2,3,0.275606060606061,0.441666666666667
+"14","Leny Yoro","2025-08-17","Manchester United","Arsenal","Home",90,"CB",2,1,2,0,4,1,0.170757575757576,0.1875
+"15","Altay Bayındır","2025-08-17","Manchester United","Arsenal","Home",90,"GK",0,0,0,0,0,0,0,0.0166666666666667
+"16","Matheus Cunha","2025-08-24","Manchester United","Fulham","Away",90,"FW,AM",2,2,2,1,1,2,0.342222222222222,0.25
+"17","Mason Mount","2025-08-24","Manchester United","Fulham","Away",68,"AM,CM",3,0,3,2,2,3,0.334962962962963,0.0906666666666667
+"18","Manuel Ugarte","2025-08-24","Manchester United","Fulham","Away",22,"CM",0,0,0,0,0,0,0,0.0680952380952381
+"19","Bryan Mbeumo","2025-08-24","Manchester United","Fulham","Away",90,"AM",1,1,1,3,0,9,0.46,-0.08
+"20","Bruno Fernandes","2025-08-24","Manchester United","Fulham","Away",90,"CM",5,1,5,1,6,0,0.573333333333333,0.268571428571429
+"21","Casemiro","2025-08-24","Manchester United","Fulham","Away",52,"CM",1,0,1,0,0,0,0.0404444444444444,0.228222222222222
+"22","Benjamin Šeško","2025-08-24","Manchester United","Fulham","Away",38,"FW",0,0,0,0,2,2,0.0234567901234568,-0.0422222222222222
+"23","Patrick Dorgu","2025-08-24","Manchester United","Fulham","Away",90,"WB",3,5,3,0,1,6,0.493333333333333,0.0321428571428571
+"24","Amad Diallo","2025-08-24","Manchester United","Fulham","Away",51,"WB",4,2,4,0,2,4,0.248074074074074,0.0922857142857143
+"25","Diogo Dalot","2025-08-24","Manchester United","Fulham","Away",39,"WB",2,3,2,0,1,3,0.134333333333333,0.0278571428571429
+"26","Luke Shaw","2025-08-24","Manchester United","Fulham","Away",86,"CB",3,1,3,0,5,1,0.329135802469136,0.0259365079365079
+"27","Harry Maguire","2025-08-24","Manchester United","Fulham","Away",4,"CB",0,0,0,0,1,0,0.000740740740740741,-0.00380952380952381
+"28","Matthijs de Ligt","2025-08-24","Manchester United","Fulham","Away",90,"CB",2,0,2,0,2,0,0.173333333333333,0.56
+"29","Leny Yoro","2025-08-24","Manchester United","Fulham","Away",86,"CB",4,2,4,1,4,0,0.487333333333333,0.331031746031746
+"30","Ayden Heaven","2025-08-24","Manchester United","Fulham","Away",4,"CB",0,0,0,0,0,0,0,-0.00380952380952381
+"31","Altay Bayındır","2025-08-24","Manchester United","Fulham","Away",90,"GK",0,0,0,1,2,0,0.116666666666667,-0.1
+"32","Matheus Cunha","2025-08-30","Manchester United","Burnley","Home",30,"FW",3,1,3,1,1,0,0.0719246031746032,-0.0333333333333333
+"33","Joshua Zirkzee","2025-08-30","Manchester United","Burnley","Home",60,"FW,AM",3,0,3,1,2,3,0.150992063492063,0.133333333333333
+"34","Mason Mount","2025-08-30","Manchester United","Burnley","Home",45,"AM",4,1,4,1,5,1,0.1625,0.0458333333333333
+"35","Kobbie Mainoo","2025-08-30","Manchester United","Burnley","Home",45,"CM",3,2,3,1,2,2,0.13764880952381,0.00833333333333333
+"36","Bryan Mbeumo","2025-08-30","Manchester United","Burnley","Home",90,"AM",3,4,3,5,2,12,0.582440476190476,-0.1
+"37","Bruno Fernandes","2025-08-30","Manchester United","Burnley","Home",90,"CM,AM",7,3,7,6,7,2,0.758630952380952,0.216666666666667
+"38","Casemiro","2025-08-30","Manchester United","Burnley","Home",71,"CM",4,0,4,0,3,3,0.191587301587302,0.0788888888888889
+"39","Benjamin Šeško","2025-08-30","Manchester United","Burnley","Home",19,"FW",0,0,0,0,0,1,0.00175925925925926,-0.0158333333333333
+"40","Diogo Dalot","2025-08-30","Manchester United","Burnley","Home",90,"WB",3,7,3,2,1,12,0.528869047619048,0.25
+"41","Amad Diallo","2025-08-30","Manchester United","Burnley","Home",90,"WB",3,7,3,2,1,7,0.487202380952381,0.116666666666667
+"42","Luke Shaw","2025-08-30","Manchester United","Burnley","Home",90,"CB",8,2,8,0,7,3,0.532142857142857,0.325
+"43","Matthijs de Ligt","2025-08-30","Manchester United","Burnley","Home",90,"CB",2,0,2,0,2,0,0.116071428571429,0
+"44","Leny Yoro","2025-08-30","Manchester United","Burnley","Home",84,"CB",3,1,3,0,2,1,0.183611111111111,0.108888888888889
+"45","Noussair Mazraoui","2025-08-30","Manchester United","Burnley","Home",6,"CB",2,0,2,0,0,1,0.00638888888888889,0.00444444444444444
+"46","Altay Bayındır","2025-08-30","Manchester United","Burnley","Home",90,"GK",0,0,0,0,2,0,0.0285714285714286,-0.1
+"47","Benjamin Šeško","2025-09-14","Manchester United","Manchester City","Away",79,"FW",0,1,0,0,0,5,0.0609281045751634,-0.0877777777777778
+"48","Casemiro","2025-09-14","Manchester United","Manchester City","Away",11,"CM",2,0,2,0,3,0,0.00841975308641975,-0.0122222222222222
+"49","Amad Diallo","2025-09-14","Manchester United","Manchester City","Away",90,"AM,WB",4,5,4,2,1,10,0.513267973856209,0.126666666666667
+"50","Bryan Mbeumo","2025-09-14","Manchester United","Manchester City","Away",90,"AM",4,4,4,0,3,8,0.31483660130719,-0.05
+"51","Bruno Fernandes","2025-09-14","Manchester United","Manchester City","Away",90,"CM,AM",18,3,18,2,10,5,0.766078431372549,0.24
+"52","Manuel Ugarte","2025-09-14","Manchester United","Manchester City","Away",79,"CM",6,1,6,0,8,1,0.212904139433551,0.254555555555556
+"53","Joshua Zirkzee","2025-09-14","Manchester United","Manchester City","Away",11,"FW",0,0,0,0,0,1,0.000718954248366013,-0.0122222222222222
+"54","Patrick Dorgu","2025-09-14","Manchester United","Manchester City","Away",90,"WB",0,2,0,3,0,17,0.43,0.32
+"55","Noussair Mazraoui","2025-09-14","Manchester United","Manchester City","Away",61,"WB",7,4,7,0,4,6,0.25173021060276,0.27562962962963
+"56","Kobbie Mainoo","2025-09-14","Manchester United","Manchester City","Away",29,"CM",1,1,1,2,1,0,0.0760802469135802,0.00859259259259259
+"57","Luke Shaw","2025-09-14","Manchester United","Manchester City","Away",90,"CB",7,1,7,0,9,1,0.271993464052288,0.0633333333333333
+"58","Matthijs de Ligt","2025-09-14","Manchester United","Manchester City","Away",90,"CB",1,0,1,0,3,0,0.0494444444444444,0.6
+"59","Leny Yoro","2025-09-14","Manchester United","Manchester City","Away",61,"CB",3,0,3,0,2,0,0.0530925925925926,0.0903703703703704
+"60","Harry Maguire","2025-09-14","Manchester United","Manchester City","Away",29,"CB",1,0,1,0,1,0,0.00948765432098766,0.0107407407407407
+"61","Altay Bayındır","2025-09-14","Manchester United","Manchester City","Away",90,"GK",0,0,0,0,1,0,0.01,-0.0666666666666667
+"62","Benjamin Šeško","2025-09-20","Manchester United","Chelsea","Home",45,"FW",1,0,1,0,1,3,0.0425,-0.015
+"63","Manuel Ugarte","2025-09-20","Manchester United","Chelsea","Home",45,"CM",2,0,2,0,0,0,0.035,0.25125
+"64","Amad Diallo","2025-09-20","Manchester United","Chelsea","Home",90,"AM,RB,CM",3,2,3,0,1,6,0.2725,0.273333333333333
+"65","Bryan Mbeumo","2025-09-20","Manchester United","Chelsea","Home",69,"AM,FW",1,0,1,0,1,8,0.113083333333333,0.0191666666666667
+"66","Mason Mount","2025-09-20","Manchester United","Chelsea","Home",21,"CM",0,0,0,0,0,0,0,-0.0116666666666667
+"67","Bruno Fernandes","2025-09-20","Manchester United","Chelsea","Home",86,"CM",7,0,7,1,3,3,0.425222222222222,0.103518518518518
+"68","Kobbie Mainoo","2025-09-20","Manchester United","Chelsea","Home",4,"CM",0,0,0,0,0,1,0.000555555555555556,-0.00355555555555556
+"69","Casemiro","2025-09-20","Manchester United","Chelsea","Home",44,"CM",4,0,4,1,2,0,0.141777777777778,-0.0488888888888889
+"70","Patrick Dorgu","2025-09-20","Manchester United","Chelsea","Home",90,"LB,WB",2,5,2,2,2,8,0.645,0.465
+"71","Noussair Mazraoui","2025-09-20","Manchester United","Chelsea","Home",64,"WB,RB",10,2,10,0,8,6,0.430222222222222,0.146962962962963
+"72","Matheus Cunha","2025-09-20","Manchester United","Chelsea","Home",26,"FW",1,2,1,0,0,3,0.0440555555555556,-0.00722222222222222
+"73","Luke Shaw","2025-09-20","Manchester United","Chelsea","Home",90,"CB",4,1,4,0,1,1,0.205,0.395833333333333
+"74","Harry Maguire","2025-09-20","Manchester United","Chelsea","Home",69,"CB",5,1,5,1,1,0,0.27025,0.118194444444444
+"75","Leny Yoro","2025-09-20","Manchester United","Chelsea","Home",21,"CB",0,0,0,0,0,0,0,-0.0233333333333333
+"76","Matthijs de Ligt","2025-09-20","Manchester United","Chelsea","Home",90,"CB",2,0,2,1,4,3,0.2825,0.638333333333333
+"77","Altay Bayındır","2025-09-20","Manchester United","Chelsea","Home",90,"GK",0,0,0,0,0,0,0,-0.06
+"78","Benjamin Šeško","2025-09-27","Manchester United","Brentford","Away",90,"FW",1,1,1,1,0,3,0.279166666666667,-0.0714285714285714
+"79","Matheus Cunha","2025-09-27","Manchester United","Brentford","Away",90,"AM",5,2,5,1,4,7,0.7125,0.0142857142857143
+"80","Bryan Mbeumo","2025-09-27","Manchester United","Brentford","Away",90,"AM,WB",2,2,2,3,1,8,0.679166666666667,0.0666666666666667
+"81","Bruno Fernandes","2025-09-27","Manchester United","Brentford","Away",90,"CM",6,1,6,1,8,3,0.670833333333333,0.00714285714285713
+"82","Manuel Ugarte","2025-09-27","Manchester United","Brentford","Away",65,"CM",4,1,4,0,2,1,0.267824074074074,0.263095238095238
+"83","Leny Yoro","2025-09-27","Manchester United","Brentford","Away",25,"CB",4,1,4,0,1,0,0.0960648148148148,0.0634920634920635
+"84","Patrick Dorgu","2025-09-27","Manchester United","Brentford","Away",84,"WB",0,1,0,0,0,2,0.116666666666667,0.304444444444444
+"85","Joshua Zirkzee","2025-09-27","Manchester United","Brentford","Away",6,"AM",0,0,0,0,0,0,0,-0.00666666666666667
+"86","Diogo Dalot","2025-09-27","Manchester United","Brentford","Away",90,"WB,CB",2,1,2,3,2,6,0.566666666666667,-0.0107142857142857
+"87","Luke Shaw","2025-09-27","Manchester United","Brentford","Away",80,"CB",2,1,2,0,2,0,0.214814814814815,0.136507936507936
+"88","Mason Mount","2025-09-27","Manchester United","Brentford","Away",10,"WB,AM",2,0,2,0,1,2,0.0171296296296296,-0.00555555555555556
+"89","Harry Maguire","2025-09-27","Manchester United","Brentford","Away",65,"CB",2,0,2,0,0,0,0.0842592592592593,-0.0206349206349206
+"90","Kobbie Mainoo","2025-09-27","Manchester United","Brentford","Away",25,"CM",1,2,1,0,3,0,0.082175925925926,-0.0138888888888889
+"91","Matthijs de Ligt","2025-09-27","Manchester United","Brentford","Away",90,"CB",2,2,2,0,0,0,0.316666666666667,0.35
+"92","Altay Bayındır","2025-09-27","Manchester United","Brentford","Away",90,"GK",0,0,0,0,3,0,0.0375,-0.0714285714285714
+"93","Benjamin Šeško","2025-10-04","Manchester United","Sunderland","Home",90,"FW",2,1,2,2,1,1,0.308888888888889,0.308333333333333
+"94","Mason Mount","2025-10-04","Manchester United","Sunderland","Home",64,"AM",4,2,4,1,2,3,0.27041975308642,-0.0177777777777778
+"95","Matheus Cunha","2025-10-04","Manchester United","Sunderland","Home",26,"AM",0,2,0,0,0,0,0.0128395061728395,-0.00722222222222222
+"96","Bryan Mbeumo","2025-10-04","Manchester United","Sunderland","Home",76,"AM",1,2,1,1,2,8,0.263067901234568,-0.0422222222222222
+"97","Kobbie Mainoo","2025-10-04","Manchester United","Sunderland","Home",14,"CM",1,0,1,0,1,1,0.0118611111111111,0.00777777777777778
+"98","Bruno Fernandes","2025-10-04","Manchester United","Sunderland","Home",90,"CM,AM",8,2,8,3,5,5,0.806944444444444,0.15
+"99","Casemiro","2025-10-04","Manchester United","Sunderland","Home",84,"CM",7,0,7,0,3,2,0.365166666666667,0.451111111111111
+"100","Manuel Ugarte","2025-10-04","Manchester United","Sunderland","Home",6,"CM",1,0,1,0,0,0,0.00291666666666667,-0.00666666666666667
+"101","Diogo Dalot","2025-10-04","Manchester United","Sunderland","Home",63,"WB",2,3,2,0,2,6,0.188416666666667,0
+"102","Patrick Dorgu","2025-10-04","Manchester United","Sunderland","Home",27,"WB",0,1,0,1,0,1,0.0354166666666667,0.0675
+"103","Amad Diallo","2025-10-04","Manchester United","Sunderland","Home",90,"WB",3,9,3,3,1,7,0.68875,0.233333333333333
+"104","Luke Shaw","2025-10-04","Manchester United","Sunderland","Home",90,"CB",2,0,2,0,1,0,0.1075,0.258333333333333
+"105","Matthijs de Ligt","2025-10-04","Manchester United","Sunderland","Home",90,"CB",1,0,1,0,2,0,0.08375,0.375
+"106","Leny Yoro","2025-10-04","Manchester United","Sunderland","Home",84,"CB",2,0,2,0,1,1,0.112,0.326666666666667
+"107","Harry Maguire","2025-10-04","Manchester United","Sunderland","Home",6,"CB",1,0,1,0,0,0,0.00291666666666667,-0.00666666666666667
+"108","Senne Lammens","2025-10-04","Manchester United","Sunderland","Home",90,"GK",0,0,0,0,1,0,0.02,-0.0833333333333333
